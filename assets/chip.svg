@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">Eason Qi · AI Developer</title>
+  <desc id="desc">QYC111. An exploded view of a chip with amber signals travelling along the circuit traces.</desc>
+  <defs>
+    <clipPath id="board"><rect width="1200" height="420" rx="16"/></clipPath>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1" fill="#393a38"/>
+    </pattern>
+    <pattern id="vents" width="7" height="7" patternUnits="userSpaceOnUse">
+      <path d="M0 0V7" stroke="#696963" stroke-width="2"/>
+    </pattern>
+    <path id="cross" d="M-7 0H7M0-7V7" fill="none" stroke="#84847e" stroke-width="1.5"/>
+    <path id="socket" d="M-180 -5 -10 -100H10L180 -5V5L10 100H-10L-180 5Z"/>
+    <path id="side" d="M-180 -5V12L-10 107H10L180 12V-5L10 90H-10Z"/>
+    <g id="pins" fill="#bebfb6">
+      <path id="pin" d="M0 0v12l4 2.25v-12Z"/>
+      <use xlink:href="#pin" x="9" y="5"/>
+      <use xlink:href="#pin" x="18" y="10"/>
+      <use xlink:href="#pin" x="27" y="15"/>
+    </g>
+    <g id="contacts">
+      <use xlink:href="#pins" x="-168" y="13"/>
+      <use xlink:href="#pins" x="-128" y="35.4"/>
+      <use xlink:href="#pins" x="-88" y="57.8"/>
+      <use xlink:href="#pins" x="-48" y="80.2"/>
+    </g>
+    <g id="pad">
+      <path d="M-8 -3H8M-8 3H8" stroke="#bcbdb6" stroke-width="3"/>
+    </g>
+    <style>
+      text { font-family: "SFMono-Regular",Consolas,"Liberation Mono",monospace }
+      .signal { stroke: #ffad32; stroke-width: 2.5; stroke-dasharray: 28 672; stroke-linecap: round }
+      @media (prefers-reduced-motion: no-preference) {
+        .signal { animation: travel 6s linear infinite }
+        .led { animation: blink 3.2s ease-in-out infinite }
+      }
+      @keyframes travel { to { stroke-dashoffset: -700 } }
+      @keyframes blink { 0%, 45%, 100% { opacity: 1 } 60%, 85% { opacity: .22 } }
+    </style>
+  </defs>
+  <g clip-path="url(#board)">
+    <rect width="1200" height="420" fill="#111210"/>
+    <path fill="url(#dots)" d="M576 0H1200V420H576Z"/>
+    <g transform="translate(896 0)">
+      <g fill="none" stroke="#464741" stroke-width="1.5" stroke-linejoin="round">
+        <g transform="scale(-1 1)">
+          <path d="M332 168H259L215 212H178L0 312"/>
+          <circle cx="332" cy="168" r="3.5" fill="#111210"/>
+          <path d="M328 177H274L230 221H162L0 321"/>
+          <circle cx="328" cy="177" r="3.5" fill="#111210"/>
+          <path d="M328 177H274L230 221H162L0 321" class="signal" style="animation-delay:-1.0s"/>
+          <path d="M324 186H289L245 230H146L0 330"/>
+          <circle cx="324" cy="186" r="3.5" fill="#111210"/>
+          <path d="M320 195H304L260 239H130L0 339"/>
+          <circle cx="320" cy="195" r="3.5" fill="#111210"/>
+          <path d="M316 204H319L275 248H114L0 348"/>
+          <circle cx="316" cy="204" r="3.5" fill="#111210"/>
+          <path d="M316 204H319L275 248H114L0 348" class="signal" style="animation-delay:-4.0s"/>
+          <path d="M312 213H334L290 257H98L0 357"/>
+          <circle cx="312" cy="213" r="3.5" fill="#111210"/>
+          <path d="M338 348H292l-74 -74H193L30 193"/>
+          <circle cx="338" cy="348" r="3.5" fill="#111210"/>
+          <path d="M338 348H292l-74 -74H193L30 193" class="signal" style="animation-delay:-1.2s"/>
+          <path d="M334 366H279l-74 -74H179L30 212"/>
+          <circle cx="334" cy="366" r="3.5" fill="#111210"/>
+          <path d="M330 384H266l-74 -74H165L30 231"/>
+          <circle cx="330" cy="384" r="3.5" fill="#111210"/>
+          <path d="M326 402H253l-74 -74H151L30 250"/>
+          <circle cx="326" cy="402" r="3.5" fill="#111210"/>
+          <path d="M326 402H253l-74 -74H151L30 250" class="signal" style="animation-delay:-4.2s"/>
+          <path d="M322 420H240l-74 -74H137L30 269"/>
+          <circle cx="322" cy="420" r="3.5" fill="#111210"/>
+          <path d="M318 438H227l-74 -74H123L30 288"/>
+          <circle cx="318" cy="438" r="3.5" fill="#111210"/>
+          <path d="M157 -10V56l62 62V136L90 215"/>
+          <path d="M169 -10V53l60 60V145L90 228"/>
+          <path d="M181 -10V50l58 58V154L90 241"/>
+          <path d="M181 -10V50l58 58V154L90 241" class="signal" style="animation-delay:-1.4s"/>
+          <path d="M193 -10V47l56 56V163L90 254"/>
+          <path d="M205 -10V44l54 54V172L90 267"/>
+          <path d="M82 430v-44L30 334V244"/>
+          <path d="M98 430v-40L40 332V244"/>
+          <path d="M114 430v-36L50 330V244"/>
+          <path d="M130 430v-32L60 328V244"/>
+          <path d="M146 430v-28L70 326V244"/>
+          <path d="M162 430v-24L80 324V244"/>
+        </g>
+        <g transform="scale(1 1)">
+          <path d="M332 168H259L215 212H178L0 312"/>
+          <circle cx="332" cy="168" r="3.5" fill="#111210"/>
+          <path d="M328 177H274L230 221H162L0 321"/>
+          <circle cx="328" cy="177" r="3.5" fill="#111210"/>
+          <path d="M328 177H274L230 221H162L0 321" class="signal" style="animation-delay:-2.6s"/>
+          <path d="M324 186H289L245 230H146L0 330"/>
+          <circle cx="324" cy="186" r="3.5" fill="#111210"/>
+          <path d="M320 195H304L260 239H130L0 339"/>
+          <circle cx="320" cy="195" r="3.5" fill="#111210"/>
+          <path d="M316 204H319L275 248H114L0 348"/>
+          <circle cx="316" cy="204" r="3.5" fill="#111210"/>
+          <path d="M316 204H319L275 248H114L0 348" class="signal" style="animation-delay:-5.6s"/>
+          <path d="M312 213H334L290 257H98L0 357"/>
+          <circle cx="312" cy="213" r="3.5" fill="#111210"/>
+          <path d="M338 348H292l-74 -74H193L30 193"/>
+          <circle cx="338" cy="348" r="3.5" fill="#111210"/>
+          <path d="M338 348H292l-74 -74H193L30 193" class="signal" style="animation-delay:-3.2s"/>
+          <path d="M334 366H279l-74 -74H179L30 212"/>
+          <circle cx="334" cy="366" r="3.5" fill="#111210"/>
+          <path d="M330 384H266l-74 -74H165L30 231"/>
+          <circle cx="330" cy="384" r="3.5" fill="#111210"/>
+          <path d="M326 402H253l-74 -74H151L30 250"/>
+          <circle cx="326" cy="402" r="3.5" fill="#111210"/>
+          <path d="M326 402H253l-74 -74H151L30 250" class="signal" style="animation-delay:-0.2s"/>
+          <path d="M322 420H240l-74 -74H137L30 269"/>
+          <circle cx="322" cy="420" r="3.5" fill="#111210"/>
+          <path d="M318 438H227l-74 -74H123L30 288"/>
+          <circle cx="318" cy="438" r="3.5" fill="#111210"/>
+          <path d="M157 -10V56l62 62V136L90 215"/>
+          <path d="M169 -10V53l60 60V145L90 228"/>
+          <path d="M181 -10V50l58 58V154L90 241"/>
+          <path d="M181 -10V50l58 58V154L90 241" class="signal" style="animation-delay:-3.4s"/>
+          <path d="M193 -10V47l56 56V163L90 254"/>
+          <path d="M205 -10V44l54 54V172L90 267"/>
+          <path d="M82 430v-44L30 334V244"/>
+          <path d="M98 430v-40L40 332V244"/>
+          <path d="M114 430v-36L50 330V244"/>
+          <path d="M130 430v-32L60 328V244"/>
+          <path d="M146 430v-28L70 326V244"/>
+          <path d="M162 430v-24L80 324V244"/>
+        </g>
+      </g>
+      <g stroke="#85867e" stroke-width="1.6" stroke-linejoin="round">
+        <g transform="translate(0 273)">
+          <use xlink:href="#side" y="10" fill="#161714"/>
+          <use xlink:href="#socket" fill="#242522"/>
+          <use xlink:href="#socket" transform="scale(.89)" fill="none"/>
+        </g>
+        <g transform="translate(0 209) scale(.93)">
+          <use xlink:href="#contacts" y="33" stroke="none"/>
+          <use xlink:href="#contacts" y="33" transform="scale(-1 1)" stroke="none"/>
+          <use xlink:href="#side" y="10" fill="#121311"/>
+          <use xlink:href="#socket" fill="#30302c" stroke="#cccdc5"/>
+          <use xlink:href="#socket" transform="scale(.9)" fill="#161714" stroke="#73746d"/>
+          <path d="M-168 12-10 100H10L168 12" stroke="#ffab2a" stroke-width="3" fill="none"/>
+        </g>
+        <g transform="translate(0 135) scale(.89)">
+          <use xlink:href="#contacts" y="37" stroke="none"/>
+          <use xlink:href="#contacts" y="37" transform="scale(-1 1)" stroke="none"/>
+          <use xlink:href="#side" y="14" fill="#252621" stroke="#e1e1d8"/>
+          <path fill="url(#vents)" d="M-175 7-10 99V119L-175 27Z"/>
+          <path d="M10 99 175 7V27L10 119Z" fill="#141513" stroke="none"/>
+          <use xlink:href="#socket" fill="#d9d9cf" stroke="#f7f7ea"/>
+          <use xlink:href="#socket" transform="scale(.94)" fill="#1b1c19" stroke="none"/>
+          <use xlink:href="#socket" transform="scale(.72)" fill="#383934" stroke="#adada3"/>
+          <use xlink:href="#socket" transform="scale(.67)" fill="#151613" stroke="none"/>
+          <g transform="matrix(1 .56 -1 .56 0 0)" stroke="none">
+            <use xlink:href="#pad" x="-40" y="-73"/>
+            <use xlink:href="#pad" transform="translate(-73 -40) rotate(90)"/>
+            <use xlink:href="#pad" x="-20" y="-73"/>
+            <use xlink:href="#pad" transform="translate(-73 -20) rotate(90)"/>
+            <use xlink:href="#pad" x="0" y="-73"/>
+            <use xlink:href="#pad" transform="translate(-73 0) rotate(90)"/>
+            <use xlink:href="#pad" x="20" y="-73"/>
+            <use xlink:href="#pad" transform="translate(-73 20) rotate(90)"/>
+            <use xlink:href="#pad" x="40" y="-73"/>
+            <use xlink:href="#pad" transform="translate(-73 40) rotate(90)"/>
+            <use xlink:href="#pad" x="-40" y="73"/>
+            <use xlink:href="#pad" transform="translate(73 -40) rotate(90)"/>
+            <use xlink:href="#pad" x="-20" y="73"/>
+            <use xlink:href="#pad" transform="translate(73 -20) rotate(90)"/>
+            <use xlink:href="#pad" x="0" y="73"/>
+            <use xlink:href="#pad" transform="translate(73 0) rotate(90)"/>
+            <use xlink:href="#pad" x="20" y="73"/>
+            <use xlink:href="#pad" transform="translate(73 20) rotate(90)"/>
+            <use xlink:href="#pad" x="40" y="73"/>
+            <use xlink:href="#pad" transform="translate(73 40) rotate(90)"/>
+            <rect x="-52" y="-52" width="104" height="104" rx="5" fill="#ffad29"/>
+            <path d="M-30-30H-14V30H-30ZM-8-30H8V30H-8ZM14-30H30V30H14Z" fill="#181915"/>
+          </g>
+          <circle class="led" cx="0" cy="87" r="4.5" fill="#ffad29" stroke="none"/>
+        </g>
+      </g>
+    </g>
+    <use xlink:href="#cross" x="30" y="30"/>
+    <use xlink:href="#cross" x="1170" y="30"/>
+    <use xlink:href="#cross" x="30" y="390"/>
+    <use xlink:href="#cross" x="1170" y="390"/>
+    <g transform="translate(76 91)">
+      <path fill="#ffad29" d="M0 0H7V22H0ZM11 0H18V22H11ZM22 0H29V22H22Z"/>
+      <text x="49" y="20" font-size="25" letter-spacing="4" fill="#bdbeb6">QYC111</text>
+    </g>
+    <text x="68" y="247" style="font-family: 'Helvetica Neue',Arial,sans-serif" font-size="117" font-weight="700" letter-spacing="-5" fill="#f2f2eb">Eason Qi</text>
+    <text x="76" y="330" font-size="36" font-weight="500" letter-spacing="2.5" fill="#ffb13b">AI DEVELOPER</text>
+    <rect class="led" x="381" y="302" width="15" height="30" fill="#ffb13b"/>
+  </g>
+</svg>
