@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 46" aria-hidden="true">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .bars path { animation: level 1.5s ease-in-out infinite }
+      .bars path:nth-child(3n) { animation-duration: 2s }
+      .bars path:nth-child(4n) { animation-duration: 1.2s }
+      .bars path:nth-child(2n) { animation-delay: -.65s }
+      .bars path:nth-child(5n) { animation-delay: -.35s }
+      .bars path:nth-child(7n) { animation-delay: -1.15s }
+    }
+    @keyframes level {
+      0%,100% { transform: scaleY(1) }
+      30% { transform: scaleY(.32) }
+      56% { transform: scaleY(.84) }
+      80% { transform: scaleY(.5) }
+    }
+  </style>
+  <path d="M0 23H265M495 23H760" stroke="#428de0" stroke-opacity=".45" stroke-width="1.5"/>
+  <g class="bars" transform="translate(380 23)" fill="none" stroke="#409aff" stroke-width="4" stroke-linecap="round">
+    <path d="M-96-2v4"/><path d="M-88-5v10"/><path d="M-80-8v16"/>
+    <path d="M-72-4v8"/><path d="M-64-10v20"/><path d="M-56-15v30"/>
+    <path d="M-48-8v16"/><path d="M-40-4v8"/><path d="M-32-9v18"/>
+    <path d="M-24-16v32"/><path d="M-16-20v40"/><path d="M-8-11v22"/>
+    <path d="M0-6v12"/><path d="M8-13v26"/><path d="M16-19v38"/>
+    <path d="M24-15v30"/><path d="M32-7v14"/><path d="M40-10v20"/>
+    <path d="M48-16v32"/><path d="M56-11v22"/><path d="M64-4v8"/>
+    <path d="M72-8v16"/><path d="M80-6v12"/><path d="M88-4v8"/><path d="M96-2v4"/>
+  </g>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 62" role="img" aria-labelledby="title">
+  <title id="title">Building AI applications · Exploring AI agent tools · Automating everyday work</title>
+  <defs>
+    <clipPath id="reveal"><rect class="advance" x="-432" y="0" width="432" height="62"/></clipPath>
+    <style>
+    .first, .second, .third { font: 500 30px Menlo,Consolas,monospace; fill: #135fae }
+      .accent { fill: #1475d4 }
+      .advance { transform: translateX(432px) }
+      .second, .third { opacity: 0 }
+      @media (prefers-color-scheme: dark) {
+      .first, .second, .third { fill: #b6dbff }
+        .accent { fill: #53adff }
+      }
+      @media (prefers-reduced-motion: no-preference) {
+        .advance { animation: type 4s steps(24,end) -2s infinite }
+        .first, .second, .third { animation: line 12s steps(1,end) -2s infinite }
+        .second { animation-delay: -10s }
+        .third { animation-delay: -6s }
+        .caret { animation: caret 1s steps(1,end) infinite }
+      }
+      @keyframes type {
+        0%,96%,100% { transform: translateX(0) }
+        42%,80% { transform: translateX(432px) }
+      }
+      @keyframes line { 0% { opacity: 1 } 33.3333%,100% { opacity: 0 } }
+      @keyframes caret { 0%,100% { opacity: 1 } 58% { opacity: .16 } }
+    </style>
+  </defs>
+  <path d="M81 23 92 33 81 43" stroke="#398ff3" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(111 0)">
+    <g clip-path="url(#reveal)">
+      <text class="first" y="43" textLength="432" lengthAdjust="spacingAndGlyphs">Building AI applications</text>
+      <text class="second" y="43" textLength="432" lengthAdjust="spacingAndGlyphs">Exploring AI agent tools</text>
+      <text class="third" y="43" textLength="432" lengthAdjust="spacingAndGlyphs">Automating everyday work</text>
+    </g>
+    <g class="advance"><rect class="accent caret" x="4" y="18" width="3" height="30" rx="1"/></g>
+  </g>
+</svg>
