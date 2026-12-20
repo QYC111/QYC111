@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 126" role="img" aria-labelledby="title">
+  <title id="title">HTML5, CSS, JavaScript, Node.js and VS Code</title>
+  <style>
+    text { font-family: "Helvetica Neue",Arial,sans-serif; font-size: 21px; font-weight: 500; text-anchor: middle; fill: #32445f }
+    @media (prefers-color-scheme: dark) { text { fill: #c9d6ed } }
+  </style>
+  <g transform="translate(69 0)">
+    <path fill="#e75528" d="M-32 7H32L26 68 0 76-26 68Z"/>
+    <path fill="#ff7446" d="M0 12H26L21 64 0 70Z"/>
+    <path fill="#fff" d="M-20 19H20L19 27H-11L-10 35H18L16 58 0 63-16 58-17 47H-9L-8 52 0 55 9 52 10 43H-18Z"/>
+    <text y="111">HTML5</text>
+  </g>
+  <g transform="translate(207 0)">
+    <path fill="#2372ce" d="M-32 7H32L26 68 0 76-26 68Z"/>
+    <path fill="#48a0fa" d="M0 12H26L21 64 0 70Z"/>
+    <path fill="#fff" d="M-20 19H20L16 58 0 63-16 58-17 47H-9L-8 52 0 55 9 52 10 43H-17L-18 35H11L12 27H-19Z"/>
+    <text y="111">CSS</text>
+  </g>
+  <g transform="translate(345 0)">
+    <rect x="-33" y="8" width="66" height="66" rx="10" fill="#f5d94d"/>
+    <text x="3" y="65" style="font-size:34px;font-weight:700;fill:#212233">JS</text>
+    <text y="111">JavaScript</text>
+  </g>
+  <g transform="translate(483 0)">
+    <path d="M0 7 30 24V58L0 75-30 58V24Z" stroke="#4da552" stroke-width="5" stroke-linejoin="round" fill="none"/>
+    <path d="M-10 27V48Q-10 60-21 54M17 33C17 25 1 24 1 33S18 37 18 46 0 55 0 47" stroke="#4da552" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <text y="111">Node.js</text>
+  </g>
+  <g transform="translate(621 0)">
+    <path d="M-34 26-26 20 17 51V7L33 14V68L17 75-34 33Z" fill="#1975b9"/>
+    <path d="M-34 56-26 62 17 31V75L33 68V14L17 7-34 49Z" fill="#1499eb"/>
+    <path d="M17 7 33 14V68L17 75Z" fill="#58bafa"/>
+    <text y="111">VS Code</text>
+  </g>
+</svg>

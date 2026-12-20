@@ -1,29 +1,15 @@
-## Hi there 👋
+<img src="./assets/header.svg" width="100%" alt="Eason Qi · Frontend × AI — From pixels to intelligence." />
 
-<!--
-**QYC111/QYC111** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### From prompt to UI
 
-Here are some ideas to get you started:
+I’m a frontend developer exploring AI-assisted coding and interfaces for AI agents. I like starting with a prompt, then getting the details right by hand.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="./assets/prompt.svg" width="100%" alt="A UI experiment. The prompt “Add a dark mode toggle” becomes a switch that changes a preview from light to dark." />
 
+### My toolkit
 
+<p align="center">
+  <img src="./assets/toolkit.svg" width="640" alt="HTML5, CSS, JavaScript, Node.js and VS Code" />
+</p>
 
-<div align="center">
-  <img alt="html5" src="https://media.giphy.com/media/XAxylRMCdpbEWUAvr8/giphy.gif" width="100" title="html">
-  <img alt="css" src="https://media.giphy.com/media/fsEaZldNC8A1PJ3mwp/giphy.gif" width="100" title="css">
-  <img alt="javascript" src="https://media3.giphy.com/media/ln7z2eWriiQAllfVcn/200w.webp" width="90" title="javascript">
-  <img alt="node" src="https://media.giphy.com/media/kdFc8fubgS31b8DsVu/giphy.gif" width="85" title="node">
-  <img alt="VSCode" src="https://i.giphy.com/media/IdyAQJVN2kVPNUrojM/200.webp" width="100" title="vscode">
-  
-</div>
-
-![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=QYC111)
+<p align="center"><sub>✦ &nbsp; Happy every day! &nbsp; ✦</sub></p>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 228" role="img" aria-labelledby="title desc">
+  <title id="title">From prompt to UI</title>
+  <desc id="desc">The request to add a dark mode toggle becomes a working switch in a small browser preview.</desc>
+  <defs>
+    <linearGradient id="accent">
+      <stop stop-color="#32cacd"/><stop offset=".5" stop-color="#628afa"/><stop offset="1" stop-color="#ae88ff"/>
+    </linearGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r="1.2" fill="#8493ba" opacity=".2"/>
+    </pattern>
+    <style>
+      text { font-family: "Helvetica Neue",Arial,sans-serif }
+      .surface { fill: #f5f8fe; stroke: #dce4f1 }
+      .label { fill: #466088 }
+      .request { fill: #172947 }
+      @media (prefers-color-scheme: dark) {
+        .surface { fill: #101929; stroke: #27364d }
+        .label { fill: #99bbeb }
+        .request { fill: #f1f6ff }
+      }
+      .window { fill: #131e34 }
+      .mode { fill: #f5f7ff }
+      .track { fill: #7770ed }
+      .knob { transform: translateX(40px) }
+      .sun { opacity: 0 }
+      @media (prefers-reduced-motion: no-preference) {
+        .window { animation: theme 8s infinite }
+        .mode { animation: ink 8s infinite }
+        .track { animation: track 8s infinite }
+        .knob { animation: toggle 8s infinite }
+        .moon { animation: moon 8s infinite }
+        .sun { animation: sun 8s infinite }
+        .cursor { animation: click 8s infinite }
+        .signal { animation: send 8s infinite }
+      }
+      @keyframes theme { 0%,31%,85%,100% { fill: #fff } 36%,80% { fill: #131e34 } }
+      @keyframes ink { 0%,31%,85%,100% { fill: #1b2944 } 36%,80% { fill: #f5f7ff } }
+      @keyframes track { 0%,31%,85%,100% { fill: #a1aec4 } 36%,80% { fill: #7770ed } }
+      @keyframes toggle { 0%,31%,85%,100% { transform: translateX(0) } 35%,80% { transform: translateX(40px) } }
+      @keyframes moon { 0%,31%,85%,100% { opacity: 0 } 36%,80% { opacity: 1 } }
+      @keyframes sun { 0%,31%,85%,100% { opacity: 1 } 36%,80% { opacity: 0 } }
+      @keyframes click {
+        0%,15%,45%,66%,95%,100% { transform: translate(46px,32px); opacity: 0 }
+        27%,36%,77%,86% { transform: translate(0,0); opacity: 1 }
+        31%,80% { transform: translate(-3px,-4px) scale(.85); opacity: 1 }
+      }
+      @keyframes send {
+        0%,22%,100% { transform: translateX(0); opacity: 0 }
+        7% { opacity: 1 }
+        19% { transform: translateX(105px); opacity: 1 }
+        21% { transform: translateX(108px); opacity: 0 }
+      }
+    </style>
+  </defs>
+  <rect class="surface" x="1" y="1" width="1118" height="226" stroke-width="2" rx="22"/>
+  <rect x="460" y="8" width="640" height="212" fill="url(#dots)"/>
+  <path d="m48 67 10 9-10 9m16 0h12" fill="none" stroke="#638eff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="label" x="91" y="84" font-weight="600" font-size="21" letter-spacing="3">PROMPT</text>
+  <text class="request" x="46" y="153" font-weight="500" font-size="37" letter-spacing="-.8">Add a dark mode toggle.</text>
+  <path d="M493 114H612m-12-12 12 12-12 12" fill="none" stroke="url(#accent)" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"/>
+  <circle class="signal" cx="497" cy="114" r="6" fill="#639aff"/>
+  <g transform="translate(660 32)">
+    <rect class="window" width="414" height="164" rx="18" stroke="#8393bc" stroke-opacity=".5" stroke-width="2"/>
+    <path d="M0 44H414" stroke="#8799ba" stroke-opacity=".35" stroke-width="1.5"/>
+    <circle cx="25" cy="23" r="5" fill="#54d8d5"/>
+    <circle cx="43" cy="23" r="5" fill="#749aff"/>
+    <circle cx="61" cy="23" r="5" fill="#ad91fc"/>
+    <path class="moon" d="M57 87a19 19 0 1 0 16 26A20 20 0 0 1 57 87Z" fill="#b19bff"/>
+    <g class="sun" stroke="#d68414" stroke-linecap="round" stroke-width="3.5" fill="none">
+      <circle cx="53" cy="104" r="10"/>
+      <path d="M53 83v4m0 34v4M32 104h4m34 0h4M38 89l3 3m24 24 3 3M38 119l3-3m24-24 3-3"/>
+    </g>
+    <text class="mode" x="93" y="115" font-weight="500" font-size="32">Dark mode</text>
+    <rect class="track" x="294" y="80" width="88" height="48" rx="24"/>
+    <circle class="knob" cx="318" cy="104" r="18" fill="#fff"/>
+    <g transform="translate(342 112)">
+      <path class="cursor" d="M0 0 8 33 15 24 23 37 30 33 22 20 34 18Z" stroke-linejoin="round" stroke="white" stroke-width="2.5" fill="#17243e"/>
+    </g>
+  </g>
+</svg>
