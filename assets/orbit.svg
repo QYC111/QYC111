@@ -1,16 +1,33 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 402" role="img" aria-labelledby="title desc">
   <title id="title">Eason Qi · AI Developer</title>
-  <desc id="desc">Fine blue rings wind around a continuously turning loop.</desc>
+  <desc id="desc">Building AI applications · Exploring AI agent tools · Automating everyday work</desc>
   <defs>
     <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
       <circle cx="13" cy="13" r="1.05" fill="#253449"/>
     </pattern>
     <clipPath id="panel"><rect width="1200" height="402" rx="20"/></clipPath>
+    <clipPath id="reveal"><rect class="advance" x="-510" y="-49" width="510" height="66"/></clipPath>
     <style>
+      .advance { transform: translateX(312px) }
+      .phrase { opacity: 0 }
+      .role { opacity: 1 }
       @media (prefers-reduced-motion: no-preference) {
         .spin { animation: spin 18s linear infinite }
-        .cursor { animation: blink 2s ease-in-out infinite }
+        .cursor { animation: blink 1s ease-in-out infinite }
+        .advance { animation: type 16s steps(24,end) -1.6s infinite }
+        .phrase { animation: line 16s steps(1,end) -1.6s infinite }
+        .apps { animation-delay: -13.6s }
+        .agents { animation-delay: -9.6s }
+        .automation { animation-delay: -5.6s }
       }
+      /* The role uses 12 characters. Each activity uses 24. */
+      @keyframes type {
+        0% { transform: translateX(0); animation-timing-function: steps(12,end) }
+        7%,20% { transform: translateX(312px); animation-timing-function: steps(12,end) }
+        24%,25%,49%,50%,74%,75%,99%,100% { transform: translateX(0) }
+        35%,45%,60%,70%,85%,95% { transform: translateX(504px) }
+      }
+      @keyframes line { 0% { opacity: 1 } 25%,100% { opacity: 0 } }
       @keyframes spin { to { transform: rotate(360deg) } }
       @keyframes blink { 0%, 40%, 100% { opacity: 1 } 60%, 80% { opacity: .12 } }
     </style>
@@ -132,8 +149,15 @@
     </g>
     <g font-family="Arial, Helvetica, sans-serif">
       <text x="76" y="211" font-size="123" letter-spacing="-6" font-weight="700" fill="#f6f9ff">Eason Qi</text>
-      <text x="84" y="292" fill="#68baff" font-family="Menlo, Consolas, monospace" font-size="44" letter-spacing="-1.5">AI Developer</text>
-      <path class="cursor" d="M398 292h25" stroke="#68baff" stroke-width="5"/>
+      <g transform="translate(84 292)" fill="#68baff" font-family="Menlo, Consolas, monospace" font-size="35">
+        <g clip-path="url(#reveal)">
+          <text class="phrase role" font-size="44" textLength="312" lengthAdjust="spacingAndGlyphs">AI Developer</text>
+          <text class="phrase apps" textLength="504" lengthAdjust="spacingAndGlyphs">Building AI applications</text>
+          <text class="phrase agents" textLength="504" lengthAdjust="spacingAndGlyphs">Exploring AI agent tools</text>
+          <text class="phrase automation" textLength="504" lengthAdjust="spacingAndGlyphs">Automating everyday work</text>
+        </g>
+        <g class="advance"><path class="cursor" d="M3 0h21" stroke="#68baff" stroke-width="5"/></g>
+      </g>
     </g>
   </g>
 </svg>
