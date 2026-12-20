@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 114" role="img" aria-labelledby="title">
+  <title id="title">HTML5, CSS, JavaScript, Node.js and Visual Studio Code</title>
+  <defs>
+    <clipPath id="css"><path d="M-35-38H35L29 30 0 39-29 30Z"/></clipPath>
+    <style>
+      @media (prefers-reduced-motion: no-preference) {
+        .html { animation: lift 6s ease-in-out infinite }
+        .five { animation: draw 6s ease-in-out infinite }
+        .scan { animation: scan 6s ease-in-out 1.2s infinite }
+        .j { animation: type 6s ease-in-out 2.4s infinite }
+        .s { animation: type 6s ease-in-out 2.56s infinite }
+        .node { animation: orbit 6s ease-in-out 3.6s infinite }
+        .fold { animation: fold 6s ease-in-out 4.8s infinite }
+        .ribbon { animation: open 6s ease-in-out 4.8s infinite }
+      }
+      @keyframes lift {
+        0%,20%,100% { transform: translateY(0) }
+        10% { transform: translateY(-5px) }
+      }
+      @keyframes draw {
+        0%,20%,100% { stroke-dashoffset: 0 }
+        7% { stroke-dashoffset: 132 }
+      }
+      @keyframes scan {
+        0% { transform: translateX(-60px) }
+        20%,100% { transform: translateX(60px) }
+      }
+      @keyframes type {
+        0%,17%,100% { transform: translateY(0) }
+        8% { transform: translateY(-10px) }
+      }
+      @keyframes orbit {
+        0% { stroke-dashoffset: 0; opacity: 0 }
+        3%,16% { opacity: 1 }
+        20%,100% { stroke-dashoffset: -240; opacity: 0 }
+      }
+      @keyframes fold {
+        0%,20%,100% { transform: scaleX(1) }
+        9% { transform: scaleX(.3) }
+      }
+      @keyframes open {
+        0%,20%,100% { transform: scaleY(1) }
+        9% { transform: scaleY(.68) }
+      }
+    </style>
+  </defs>
+  <g transform="translate(60 57)">
+    <g class="html">
+      <path fill="#e44d26" d="M-35-38H35L29 30 0 39-29 30Z"/>
+      <path fill="#ff703b" d="M0-32H29L24 26 0 33Z"/>
+      <path class="five" fill="none" stroke="white" stroke-width="8.5" stroke-dasharray="180" d="M21-20H-17L-15-2H15L13 17 0 21-13 17-14 8"/>
+    </g>
+  </g>
+  <g transform="translate(200 57)" clip-path="url(#css)">
+    <path fill="#136fc2" d="M-35-38H35L29 30 0 39-29 30Z"/>
+    <path fill="#20a5f3" d="M0-32H29L24 26 0 33Z"/>
+    <path fill="none" stroke="white" stroke-width="8.5" d="M-21-20H17L13 17 0 21-13 17-14 8M-17-2H15"/>
+    <g class="scan" transform="translate(-60 0)">
+      <path d="M6-43H23L-6 43H-23Z" fill="white" opacity=".34"/>
+    </g>
+  </g>
+  <g transform="translate(340 57)">
+    <rect x="-36" y="-36" width="72" height="72" rx="9" fill="#f7d938"/>
+    <g fill="none" stroke="#191c20" stroke-width="6.6">
+      <path class="j" d="M-6-8V16Q-6 25-14 25Q-20 25-23 19"/>
+      <path class="s" d="M24-1C20-10 5-8 6 2S26 9 25 19C24 28 9 28 4 19"/>
+    </g>
+  </g>
+  <g transform="translate(480 57)" fill="none" stroke-linejoin="round" stroke="#58ad48">
+    <path stroke-width="5" d="M0-39 34-19.5V19.5L0 39-34 19.5V-19.5Z"/>
+    <path stroke-width="5.4" stroke-linecap="round" d="M-12-13V13Q-12 22-24 16M19-6C18-16 0-15 0-6S20-3 20 7C20 17-1 16-1 6"/>
+    <path class="node" opacity="0" pathLength="240" stroke="#b7f88b" stroke-width="6.5" stroke-linecap="round" stroke-dasharray="39 201" d="M0-39 34-19.5V19.5L0 39-34 19.5V-19.5Z"/>
+  </g>
+  <g transform="translate(620 57)">
+    <g class="ribbon">
+      <path d="M-38-16-29-23 20 12V-38L37-30V30L20 38-38-9Z" fill="#0968b1"/>
+      <path d="M-38 16-29 23 20-12V38L37 30V-30L20-38-38 9Z" fill="#1099ed"/>
+    </g>
+    <g transform="translate(20 0)">
+      <path class="fold" d="M0-38 17-30V30L0 38Z" fill="#5ac3fa"/>
+    </g>
+  </g>
+</svg>
