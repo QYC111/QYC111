@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 202" role="img" aria-labelledby="flow-title">
+  <title id="flow-title">Idea → Codex → Coding → Testing → Ship. Always learning. Always building.</title>
+  <defs>
+    <style>
+      .flow { --blue: #076bc7; --ink: #344d69; --line: #8daecf; --dot: #16814e }
+      @media (prefers-color-scheme: dark) {
+        .flow { --blue: #62bdff; --ink: #bccee3; --line: #466682; --dot: #42d597 }
+      }
+      .step { color: var(--ink); font: 500 24px Arial, sans-serif; text-anchor: middle }
+      .step text { fill: currentColor; stroke: none }
+      .step .halo { opacity: 0; fill: var(--blue); stroke: none }
+      .arrow { stroke: var(--line); stroke-width: 2.2 }
+      .pulse { stroke: var(--blue); stroke-width: 3.5; opacity: 0 }
+      .signature { fill: var(--ink); font: 21px Menlo,Consolas,monospace; text-anchor: middle }
+      @media (prefers-reduced-motion: no-preference) {
+        .step { animation: highlight 6s ease-in-out var(--delay) infinite }
+        .step .halo { animation: halo 6s ease-in-out var(--delay) infinite }
+        .pulse { animation: move 6s ease-in-out var(--delay) infinite }
+        .tick { animation: check 6s ease-in-out -2s infinite }
+        .beacon { animation: breathe 3s ease-in-out infinite }
+      }
+      @keyframes highlight {
+        0%,13% { color: var(--blue) }
+        19%,95% { color: var(--ink) }
+        100% { color: var(--blue) }
+      }
+      @keyframes halo {
+        0%,13%,100% { opacity: .14 }
+        19%,95% { opacity: 0 }
+      }
+      @keyframes move {
+        0%,7% { opacity: 0; transform: translateX(0) }
+        9%,15% { opacity: 1 }
+        17%,100% { opacity: 0; transform: translateX(56px) }
+      }
+      @keyframes check {
+        0%,96% { stroke-dashoffset: 32 }
+        7%,90% { stroke-dashoffset: 0 }
+      }
+      @keyframes breathe {
+        0%,100% { transform: scale(.75); opacity: .32 }
+        65% { transform: scale(1.4); opacity: .06 }
+      }
+    </style>
+    <path id="link" d="M0 0H68M61-6 68 0 61 6"/>
+  </defs>
+  <g class="flow">
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 46)">
+      <g class="arrow">
+        <use href="#link" x="96"/><use href="#link" x="236"/>
+        <use href="#link" x="376"/><use href="#link" x="516"/>
+        <path class="pulse" style="--delay:0s" d="M96 0h12"/>
+        <path class="pulse" style="--delay:-5s" d="M236 0h12"/>
+        <path class="pulse" style="--delay:-4s" d="M376 0h12"/>
+        <path class="pulse" style="--delay:-3s" d="M516 0h12"/>
+      </g>
+      <g stroke="currentColor" stroke-width="3.2">
+        <g class="step" style="--delay:0s" transform="translate(60 0)">
+          <circle class="halo" r="31"/>
+          <path d="M-6 9C-6 4-13 2-13-6a13 13 0 0 1 26 0C13 2 6 4 6 9ZM-5 15H5M-2 20H2M0 8V0L-4-4M0 0 4-4"/>
+          <text y="60">Idea</text>
+        </g>
+        <g class="step" style="--delay:-5s" transform="translate(200 0)">
+          <circle class="halo" r="31"/>
+          <path d="M-14-14Q-8-27 5-18Q20-20 18-5Q27 8 14 14Q8 27-5 18Q-20 20-18 5Q-27-8-14-14Z"/>
+          <path d="M-9-6-5 0-9 6M1 6H10"/>
+          <text y="60">Codex</text>
+        </g>
+        <g class="step" style="--delay:-4s" transform="translate(340 0)">
+          <circle class="halo" r="31"/>
+          <path d="M-11-10-21 0-11 10M11-10 21 0 11 10M5-17-5 17"/>
+          <text y="60">Coding</text>
+        </g>
+        <g class="step" style="--delay:-3s" transform="translate(480 0)">
+          <circle class="halo" r="31"/>
+          <path d="M-9-19H9M-6-19V-5L-17 13Q-20 18-14 18H14Q20 18 17 13L6-5V-19M-11 4H11"/>
+          <circle cx="-4" cy="11" r="1"/><circle cx="4" cy="9" r=".6"/>
+          <text y="60">Testing</text>
+        </g>
+        <g class="step" style="--delay:-2s" transform="translate(620 0)">
+          <circle class="halo" r="31"/>
+          <circle r="19"/>
+          <path class="tick" d="M-9 0-3 6 10-7" stroke-dasharray="32"/>
+          <text y="60">Ship</text>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(0 170)">
+      <g transform="translate(127 0)" fill="var(--dot)">
+        <circle class="beacon" r="11" opacity=".18"/>
+        <circle r="6"/>
+      </g>
+      <text class="signature" x="356" y="7" textLength="403" lengthAdjust="spacingAndGlyphs">Always learning. Always building.</text>
+    </g>
+  </g>
+</svg>

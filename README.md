@@ -11,3 +11,7 @@
 <p align="center">
   <img src="./assets/tools.svg" width="600" alt="TypeScript, Visual Studio Code, Codex, Claude Code and Gemini" />
 </p>
+
+<p align="center">
+  <img src="./assets/workflow.svg" width="600" alt="Idea → Codex → Coding → Testing → Ship. ● Always learning. Always building." />
+</p>
